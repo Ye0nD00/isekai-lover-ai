@@ -1,0 +1,29 @@
+# Android Studio
+.idea/
+.gradle/
+local.properties
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# OS / Temp
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Secrets / Env
+.env
+.env.*
+secrets.*
+config.local.*
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/nav_one"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="친구" />
+    <item
+        android:id="@+id/nav_two"
+        android:icon="@android:drawable/ic_dialog_email"
+        android:title="채팅" />
+    <item
+        android:id="@+id/nav_three"
+        android:icon="@android:drawable/ic_menu_preferences"
+        android:title="설정" />
+
+
+</menu>

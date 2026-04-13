@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- 기본 -->
+    <style name="ThemeAppDefault" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#673AB7</item>
+        <item name="colorPrimaryContainer">#D1C4E9</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#212121</item>
+
+        <item name="android:navigationBarColor">?attr/colorSurface</item>
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+
+        <item name="colorBubbleMe">#7C4DFF</item>         <!-- 보라 계열 -->
+        <item name="colorOnBubbleMe">#FFFFFF</item>
+        <item name="colorBubbleOther">#F1F1F1</item>      <!-- 연회색 -->
+        <item name="colorOnBubbleOther">#212121</item>
+    </style>
+
+    <!-- 핑크 -->
+    <style name="ThemeAppPink" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#E91E63</item>
+        <item name="colorPrimaryContainer">#F8BBD0</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="colorSurface">#FFFFFF</item>
+        <item name="colorOnSurface">#212121</item>
+
+        <item name="android:navigationBarColor">?attr/colorSurface</item>
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+
+        <item name="colorBubbleMe">#E91E63</item>         <!-- 핑크 -->
+        <item name="colorOnBubbleMe">#FFFFFF</item>
+        <item name="colorBubbleOther">#FFE5EE</item>      <!-- 아주 연한 핑크톤 -->
+        <item name="colorOnBubbleOther">#212121</item>
+    </style>
+
+    <!-- 다크 -->
+    <style name="ThemeAppDark" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#FFFFFF</item>
+        <item name="colorPrimaryContainer">#424242</item>
+        <item name="colorOnPrimary">#000000</item>
+
+        <item name="colorSurface">#000000</item>
+        <item name="colorOnSurface">#FFFFFF</item>
+
+        <item name="android:navigationBarColor">?attr/colorSurface</item>
+        <item name="android:statusBarColor">?attr/colorSurface</item>
+
+        <item name="colorBubbleMe">#FFFFFF</item>         <!-- 내 말풍선 흰색 -->
+        <item name="colorOnBubbleMe">#000000</item>       <!-- 글자는 검정 -->
+        <item name="colorBubbleOther">#1F1F1F</item>      <!-- 상대 말풍선 진회색 -->
+        <item name="colorOnBubbleOther">#EAEAEA</item>
+    </style>
+
+</resources>

@@ -1,0 +1,302 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/ivProfile"
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:src="@android:drawable/sym_def_app_icon"
+        android:scaleType="centerCrop"
+        app:shapeAppearanceOverlay="@style/CircleImage"
+        android:contentDescription="프로필 미리보기"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true" />
+
+
+    <LinearLayout
+        android:id="@+id/nameContainer"
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_toEndOf="@id/ivProfile"
+        android:layout_alignTop="@id/ivProfile"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="8dp">
+
+        <TextView
+            android:id="@+id/tvNameLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="이름 : "
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:layout_gravity="center_vertical" />
+
+        <EditText
+            android:id="@+id/etName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="이름 입력"
+            android:inputType="textPersonName"
+            android:layout_marginStart="8dp" />
+    </LinearLayout>
+
+
+    <Button
+        android:id="@+id/btnPickImage"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="사진 가져오기"
+        android:layout_below="@id/ivProfile"
+        android:layout_alignStart="@id/ivProfile"
+        android:layout_marginTop="16dp" />
+
+    <!-- 구분선 -->
+    <View
+        android:id="@+id/divider"
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="#E0E0E0"
+        android:layout_below="@id/btnPickImage"
+        android:layout_marginTop="24dp" />
+
+
+    <TextView
+        android:id="@+id/tvTraitTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="성격 추가"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:padding="8dp"
+        android:layout_below="@id/divider"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="12dp" />
+
+
+    <ScrollView
+        android:id="@+id/traitScroll"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_below="@id/tvTraitTitle"
+        android:layout_marginTop="12dp">
+
+        <LinearLayout
+            android:id="@+id/traitContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingBottom="24dp">
+
+            <!-- 1) 챗봇과 나의 관계 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="1)챗봇과 나의 관계" />
+
+            <EditText
+                android:id="@+id/etRelation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="챗봇은 나의 ..."
+                android:inputType="text"
+                android:layout_marginTop="6dp" />
+
+            <TextView
+                android:id="@+id/tvCallMeLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="호칭" />
+
+            <EditText
+                android:id="@+id/etCallMe"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="나를 이렇게 불러줬으면 좋겠어"
+                android:inputType="text"
+                android:layout_marginTop="6dp" />
+
+            <TextView
+                android:id="@+id/tvJobLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="챗봇의 직업은?"
+                android:layout_marginTop="8dp" />
+
+            <EditText
+                android:id="@+id/etJob"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="(최대 10자)"
+                android:maxLength="10"
+                android:inputType="text" />
+
+            <!-- 구분선 -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E0E0E0"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- 2) 챗봇의 말투 (다중선택) -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="2) 챗봇의 말투 (다중선택)" />
+
+            <!-- 체크박스 묶음 -->
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp">
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content">
+
+                    <CheckBox
+                        android:id="@+id/cbKind"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="다정함"/>
+
+                    <CheckBox
+                        android:id="@+id/cbTsundere"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="츤데레"
+                        android:layout_marginStart="16dp"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp">
+
+                    <CheckBox
+                        android:id="@+id/cbCold"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="차가움"/>
+
+                    <CheckBox
+                        android:id="@+id/cbHonorific"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="존대말"
+                        android:layout_marginStart="16dp"/>
+                </LinearLayout>
+
+                <LinearLayout
+                    android:orientation="horizontal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp">
+
+                    <CheckBox
+                        android:id="@+id/cbHumorous"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="유머러스"/>
+
+                    <CheckBox
+                        android:id="@+id/cbCute"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="애교"
+                        android:layout_marginStart="16dp"/>
+                </LinearLayout>
+
+                <!-- 기타(사용자 입력) -->
+                <EditText
+                    android:id="@+id/etToneOther"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:hint="말투 기타 (선택 입력)"
+                    android:inputType="text"
+                    android:layout_marginTop="8dp"/>
+            </LinearLayout>
+
+            <!-- 구분선 -->
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E0E0E0"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- 3) 챗봇의 MBTI -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="3) 챗봇의 MBTI" />
+
+            <LinearLayout
+                android:orientation="horizontal"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:layout_marginTop="6dp">
+
+                <EditText
+                    android:id="@+id/etMbti"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:hint="예: INFP"
+                    android:maxLength="4"
+                    android:inputType="textCapCharacters"/>
+
+                <CheckBox
+                    android:id="@+id/cbMbtiUnknown"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="모름"
+                    android:layout_marginStart="12dp"/>
+            </LinearLayout>
+
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="#E0E0E0"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="12dp" />
+
+            <!-- 4) 구체적인 설정 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="4) 구체적인 설정" />
+
+            <EditText
+                android:id="@+id/etDetails"
+                android:layout_width="match_parent"
+                android:layout_height="120dp"
+                android:gravity="top|start"
+                android:hint="최대 200자"
+                android:maxLength="200"
+                android:inputType="textMultiLine"
+                android:layout_marginTop="6dp" />
+
+            <!-- 저장 버튼 -->
+            <Button
+                android:id="@+id/btnSaveFriend"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="저장"
+                android:layout_marginTop="16dp"/>
+        </LinearLayout>
+    </ScrollView>
+</RelativeLayout>

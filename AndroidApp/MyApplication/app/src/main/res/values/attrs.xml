@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 말풍선 배경색 -->
+    <attr name="colorBubbleMe" format="color"/>
+    <attr name="colorBubbleOther" format="color"/>
+    <!-- 말풍선 안의 글자색 -->
+    <attr name="colorOnBubbleMe" format="color"/>
+    <attr name="colorOnBubbleOther" format="color"/>
+</resources>
